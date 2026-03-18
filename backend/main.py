@@ -28,7 +28,7 @@ from backend.transcription import (
 )
 
 # Features
-from backend.features.response_gen import generate_responses, is_question
+from backend.features.response_gen import generate_responses, is_question, get_default_tones
 from backend.features.ghost_mode import generate_catchup, check_name_mention
 from backend.features.email_gen import detect_decision, generate_email, get_email_draft, send_email_by_id
 from backend.features.doc_gen import generate_document
@@ -378,6 +378,8 @@ async def handle_client_message(message: dict, _ws: WebSocket):
         else:
             context_engine.campaign = None
 
+        tone_defaults = get_default_tones(context_engine.campaign)
+
         print(f"\n🎙️ Meeting started: {context_engine.meeting_name} [{audio_mode}]")
 
         meeting_intelligence.reset()
@@ -406,6 +408,7 @@ async def handle_client_message(message: dict, _ws: WebSocket):
                 "meeting_name": context_engine.meeting_name,
                 "campaign_id": active_campaign.id if active_campaign else None,
                 "campaign_type": active_campaign.campaign_type if active_campaign else None,
+                "tone_defaults": tone_defaults,
             }
         )
 

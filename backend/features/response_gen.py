@@ -112,10 +112,24 @@ def get_default_tones(campaign: Optional[Dict[str, Any]]) -> list[str]:
         or c_type == "job_interview_candidate"
     )
     goal_has_formal = "formal" in meeting_goal or response_style == "formal"
-    goal_has_professional_meeting = "professional" in meeting_goal or "meeting" in meeting_goal or c_type == "negotiation"
+    goal_has_negotiation = (
+        c_type == "negotiation"
+        or "negot" in meeting_goal
+        or "favorable terms" in meeting_goal
+        or "walk away" in meeting_goal
+        or "batna" in meeting_goal
+        or "concession" in meeting_goal
+        or "terms" in meeting_goal
+    )
+    goal_has_professional_meeting = (
+        "professional" in meeting_goal
+        or "meeting" in meeting_goal
+        or response_style == "executive"
+    )
 
     # Custom campaigns can explicitly steer goal/intent via response_style.
-    if response_style and ("collab" in response_style or "collabor" in response_style):
+    # Avoid overriding real campaign types like `negotiation`.
+    if c_type == "custom" and response_style and ("collab" in response_style or "collabor" in response_style):
         goal_has_team_sync = True
         goal_has_professional_meeting = False
 
@@ -127,6 +141,10 @@ def get_default_tones(campaign: Optional[Dict[str, Any]]) -> list[str]:
 
     if goal_has_recruiting:
         return ["Formal", "Analytical", "Friendly"]
+
+    if goal_has_negotiation:
+        # Negotiation: three complementary angles.
+        return ["Collaborative", "Competitive", "Compromise"]
 
     if goal_has_formal or goal_has_professional_meeting:
         return ["Formal", "Professional", "Concise"]

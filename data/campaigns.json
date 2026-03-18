@@ -3,18 +3,17 @@
     "name": "Weekly Product Sync",
     "campaign_type": "negotiation",
     "meta_fields": {
-      "relationship_importance": "one_time",
-      "meeting_goal": "yes ",
-      "negotiation_type": "partnership"
+      "negotiation_type": "contract",
+      "relationship_importance": "one_time"
     },
     "is_template": false,
-    "id": "24c99cf7-8ce6-4fcf-a71d-cdcc1a4e022b",
+    "id": "66049149-5281-4d5d-837d-27e48c09fe27",
     "user_id": null,
-    "created_at": "2026-03-18T19:16:17.690144",
-    "updated_at": "2026-03-18T19:17:29.687603",
+    "created_at": "2026-03-18T19:29:25.653264",
+    "updated_at": "2026-03-18T19:30:22.731002",
     "meetings_run": 1,
-    "tasks_detected": 2,
+    "tasks_detected": 3,
     "decisions_detected": 1,
-    "emails_drafted": 2,
+    "emails_drafted": 3,
     "emails_sent": 0,
     "last_used_at": 
