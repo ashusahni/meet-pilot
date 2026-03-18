@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest frontend -- --template react)",
+      "Bash(npm install)",
+      "Bash(npm install -D tailwindcss postcss autoprefixer)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(./node_modules/.bin/tailwindcss init -p)",
+      "Bash(node node_modules/tailwindcss/lib/cli.js init -p)",
+      "Bash(node -e \"console.log\\(require\\(''d:/meetpilot/frontend/node_modules/tailwindcss/package.json''\\).version\\)\")",
+      "Bash(npm install -D @tailwindcss/vite)",
+      "Bash(pip install pytz)",
+      "Bash(pip show pytz)",
+      "Bash(pip install PyAudio)",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"from backend.main import app; print\\(''main.py OK''\\)\")",
+      "Bash(npm run build)"
+    ]
+  }
+}

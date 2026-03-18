@@ -1,0 +1,67 @@
+[
+  {
+    "id": "product_sync_feb14_chunk1",
+    "text": "Team discussed vendor options for analytics integration. Priya presented three vendors: Vendor A at 2 lakhs per month with basic features, Vendor B at 3.2 lakhs per month with comprehensive analytics and API access, and Vendor C at 5 lakhs per month with enterprise features. After extensive debate about feature-to-cost ratio, the team decided to go with Vendor B. Priya was assigned to complete a detailed feature comparison document by February 21.",
+    "metadata": {
+      "meeting_name": "Weekly Product Sync",
+      "date": "2025-02-14",
+      "participants": "Priya, Amit, Sarah, Karma",
+      "decisions": "Go with Vendor B at 3.2L/month for analytics integration",
+      "action_items": "Priya: Complete feature comparison by Feb 21",
+      "owners": "Priya",
+      "status": "overdue"
+    }
+  },
+  {
+    "id": "product_sync_feb14_chunk2",
+    "text": "Discussion moved to the mobile app redesign timeline. Amit proposed a three-phase approach: Phase 1 wireframes and user testing in March, Phase 2 development in April-May, Phase 3 beta testing and launch in June. Sarah raised concerns about the aggressive timeline given the team size. Decision was to hire two additional frontend developers to support the timeline. Karma was tasked with drafting the job descriptions by February 18.",
+    "metadata": {
+      "meeting_name": "Weekly Product Sync",
+      "date": "2025-02-14",
+      "participants": "Priya, Amit, Sarah, Karma",
+      "decisions": "Three-phase mobile app redesign, hire 2 frontend developers",
+      "action_items": "Karma: Draft job descriptions by Feb 18",
+      "owners": "Karma",
+      "status": "completed"
+    }
+  },
+  {
+    "id": "q3_planning_feb20_chunk1",
+    "text": "Budget discussion for Q3 marketing campaign. Amit proposed 5 lakhs total budget with 60 percent allocated to digital marketing and 40 percent to events. Sarah raised concern about event ROI from Q2, noting that the three events in Q2 generated only 12 leads compared to 340 leads from digital campaigns. Decision was to allocate the full 5 lakhs but start with a digital-only phase for the first month, evaluate performance metrics, then decide on events for the remaining months.",
+    "metadata": {
+      "meeting_name": "Q3 Planning",
+      "date": "2025-02-20",
+      "participants": "Amit, Sarah, Karma",
+      "decisions": "5L Q3 marketing budget, digital-first approach, evaluate before events",
+      "action_items": "Sarah: Prepare digital campaign strategy by Feb 28",
+      "owners": "Sarah",
+      "status": "in-progress"
+    }
+  },
+  {
+    "id": "q3_planning_feb20_chunk2",
+    "text": "Reviewed hiring pipeline for engineering team. Currently have 3 open positions: 2 frontend developers for mobile app redesign and 1 DevOps engineer. Priya reported that 15 candidates have been shortlisted for frontend roles and interviews start next week. The DevOps position has been open for 6 weeks with only 4 applications. Decision was to engage a recruiting agency for the DevOps role and increase the salary range by 15 percent to attract better candidates.",
+    "metadata": {
+      "meeting_name": "Q3 Planning",
+      "date": "2025-02-20",
+      "participants": "Priya, Amit, Sarah, Karma",
+      "decisions": "Engage recruiting agency for DevOps, increase salary range 15%",
+      "action_items": "Priya: Contact 3 recruiting agencies by Feb 25",
+      "owners": "Priya",
+      "status": "completed"
+    }
+  },
+  {
+    "id": "design_review_feb27_chunk1",
+    "text": "Amit presented the completed wireframes for the mobile app redesign. The new navigation reduces the number of taps to reach any feature from 4 to 2. User testing with 20 participants showed 85 percent positive feedback on the new layout. Three main concerns raised: the search bar placement feels hidden, the notification center needs better visual hierarchy, and the onboarding flow is too long at 7 screens. Decision was to move search to the top bar, redesign notification badges, and cut onboarding to 4 screens maximum.",
+    "metadata": {
+      "meeting_name": "Design Review",
+      "date": "2025-02-27",
+      "participants": "Amit, Sarah, Karma",
+      "decisions": "Move search to top bar, redesign notifications, cut onboarding to 4 screens",
+      "action_items": "Amit: Update wireframes by March 5",
+      "owners": "Amit",
+      "status": "in-progress"
+    }
+  }
+]

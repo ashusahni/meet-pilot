@@ -1,0 +1,87 @@
+Collecting fastapi==0.115.0 (from -r requirements.txt (line 2))
+  Using cached fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.30.0 (from -r requirements.txt (line 3))
+  Using cached uvicorn-0.30.0-py3-none-any.whl.metadata (6.3 kB)
+Collecting websockets==12.0 (from -r requirements.txt (line 4))
+  Using cached websockets-12.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting python-dotenv==1.0.1 (from -r requirements.txt (line 5))
+  Using cached python_dotenv-1.0.1-py3-none-any.whl.metadata (23 kB)
+Collecting deepgram-sdk==3.7.0 (from -r requirements.txt (line 8))
+  Using cached deepgram_sdk-3.7.0-py3-none-any.whl.metadata (13 kB)
+Collecting groq==0.11.0 (from -r requirements.txt (line 11))
+  Using cached groq-0.11.0-py3-none-any.whl.metadata (13 kB)
+Collecting google-generativeai==0.8.0 (from -r requirements.txt (line 12))
+  Using cached google_generativeai-0.8.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting chromadb (from -r requirements.txt (line 15))
+  Using cached chromadb-1.5.5-cp39-abi3-win_amd64.whl.metadata (7.3 kB)
+Collecting google-auth==2.35.0 (from -r requirements.txt (line 18))
+  Using cached google_auth-2.35.0-py2.py3-none-any.whl.metadata (4.7 kB)
+Collecting google-auth-oauthlib==1.2.0 (from -r requirements.txt (line 19))
+  Using cached google_auth_oauthlib-1.2.0-py2.py3-none-any.whl.metadata (2.7 kB)
+Collecting google-api-python-client==2.150.0 (from -r requirements.txt (line 20))
+  Using cached google_api_python_client-2.150.0-py2.py3-none-any.whl.metadata (6.7 kB)
+Collecting pytz==2024.1 (from -r requirements.txt (line 27))
+  Using cached pytz-2024.1-py2.py3-none-any.whl.metadata (22 kB)
+Collecting pydantic==2.9.0 (from -r requirements.txt (line 30))
+  Using cached pydantic-2.9.0-py3-none-any.whl.metadata (146 kB)
+Collecting httpx==0.27.0 (from -r requirements.txt (line 31))
+  Using cached httpx-0.27.0-py3-none-any.whl.metadata (7.2 kB)
+Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r requirements.txt (line 2))
+  Using cached starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+Requirement already satisfied: typing-extensions>=4.8.0 in c:\users\ashut\downloads\telegram desktop\meet-pilot\meet-pilot\run_venv\lib\site-packages (from fastapi==0.115.0->-r requirements.txt (line 2)) (4.15.0)
+Collecting annotated-types>=0.4.0 (from pydantic==2.9.0->-r requirements.txt (line 30))
+  Using cached annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.23.2 (from pydantic==2.9.0->-r requirements.txt (line 30))
+  Using cached pydantic_core-2.23.2.tar.gz (401 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Preparing metadata (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [24 lines of output]
+  Python reports SOABI: cp314-win_amd64
+  Computed rustc target triple: x86_64-pc-windows-msvc
+  Installation directory: C:\Users\ashut\AppData\Local\puccinialin\puccinialin\Cache
+  Rustup already downloaded
+  Installing rust to C:\Users\ashut\AppData\Local\puccinialin\puccinialin\Cache\rustup
+  warn: It looks like you have an existing rustup settings file at:
+  warn: C:\Users\ashut\.rustup\settings.toml
+  warn: Rustup will install the default toolchain as specified in the settings file,
+  warn: instead of the one inferred from the default host triple.
+  warn: installing msvc toolchain without its prerequisites
+  info: profile set to minimal
+  info: default host triple is x86_64-pc-windows-msvc
+  warn: Updating existing toolchain, profile choice will be ignored
+  info: syncing channel updates for stable-x86_64-pc-windows-msvc
+  info: default toolchain set to stable-x86_64-pc-windows-msvc
+  Checking if cargo is installed
+  cargo 1.94.0 (85eff7c80 2026-01-15)
+  
+  Cargo, the Rust package manager, is not installed or is not on PATH.
+  This package requires Rust and Cargo to compile extensions. Install it through
+  the system's package manager or via https://rustup.rs/
+  
+  Checking for Rust toolchain....
+  Rust not found, installing into a temporary directory
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 25.3 -> 26.0.1
+[notice] To update, run: C:\Users\ashut\Downloads\Telegram Desktop\meet-pilot\meet-pilot\run_venv\Scripts\python.exe -m pip install --upgrade pip
+error: metadata-generation-failed
+
+Encountered error while generating package metadata.
+
+pydantic-core
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.

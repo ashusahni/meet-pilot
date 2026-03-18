@@ -1,0 +1,31 @@
+# Backend
+fastapi==0.115.0
+uvicorn==0.30.0
+websockets==12.0
+python-dotenv==1.0.1
+
+# Transcription
+deepgram-sdk==3.7.0
+
+# LLMs
+groq==0.11.0
+google-generativeai==0.8.0
+
+# Vector Database
+chromadb
+
+# Google APIs (email + calendar)
+google-auth==2.35.0
+google-auth-oauthlib==1.2.0
+google-api-python-client==2.150.0
+
+# Audio capture
+# PyAudio==0.2.14
+# Windows: if pip install PyAudio fails, run: pip install pipwin && pipwin install pyaudio
+
+# Timezone handling (for Calendar API)
+pytz==2024.1
+
+# Utilities
+pydantic==2.9.0
+httpx==0.27.0
